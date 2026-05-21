@@ -1,0 +1,13 @@
+[project]
+name = "poetry"
+version = "0.1.0"
+description = "Randomly get a sentence of poetry"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.32.5",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
